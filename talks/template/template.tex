@@ -1,0 +1,71 @@
+\documentclass[aspectratio=169, 12pt]{beamer}
+\usepackage{macros_beamer}
+\setEPFLandERCTitleGraphic
+
+\definecolor{waBg}{HTML}{ECE5DD}
+\definecolor{waTop}{HTML}{075E54}
+\definecolor{waGreen}{HTML}{DCF8C6}
+
+
+\title{My best presentation}
+
+\author{Michel Bierlaire and Jurarat Thangnoi}
+
+
+\institute{ Transport and Mobility Laboratory, EPFL \\
+School of Architecture, Civil and Environmental Engineering \\
+Ecole Polytechnique Fédérale de Lausanne
+}
+
+\date{\today}
+
+
+\AtBeginSection[]
+{
+\begin{frame}{Outline}
+%\begin{multicols}{2}
+  \tableofcontents[currentsection,subsectionstyle=hide]
+%\end{multicols}
+\end{frame}
+}
+
+
+\def\Put(#1,#2)#3{\leavevmode\makebox(0,0){\put(#1,#2){#3}}}
+
+\begin{document}
+
+\begin{frame}
+\titlepage
+\end{frame}
+
+\section{First section}
+
+\begin{frame}{First frame}
+\begin{block}{Block}
+Some content
+\end{block}
+
+\begin{blockitem}{Itemized block}
+\item Item 1
+\item Item 2
+\end{blockitem}
+
+\end{frame}
+
+\section{Second section}
+
+\begin{frame}{Bibliographical references}
+  \begin{blockitem}{References}
+  \item The file \texttt{transpor.bib} is in \texttt{github/bibtex}.
+  \item Cite as \cite{Bier2015}
+  \item Multiple citations: \cite{Bier03,Bier23}
+  \end{blockitem}
+\end{frame}
+
+\begin{frame}[allowframebreaks]{Bibliography}
+\bibliographystyle{apalike}
+\bibliography{transpor}
+\end{frame}
+
+\end{document}
+
