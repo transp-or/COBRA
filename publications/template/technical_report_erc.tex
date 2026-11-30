@@ -1,0 +1,103 @@
+\documentclass[12pt,a4paper]{article}
+
+\usepackage[T1]{fontenc}
+\usepackage[latin9]{inputenc}
+\usepackage{graphicx}
+
+\usepackage[dcucite,abbr]{harvard}
+\harvardparenthesis{none}
+\harvardyearparenthesis{round}
+%\newcommand{\citeasnoun}[1]{\cite{#1}}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%% User specified LaTeX commands.
+\usepackage{euler,times}
+
+%\usepackage{euler,beton}
+
+\newcommand{\footnoteremember}[2]{
+\footnote{#2}
+  \newcounter{#1}
+  \setcounter{#1}{\value{footnote}}
+} 
+\newcommand{\footnoterecall}[1]{
+\footnotemark[\value{#1}]
+} 
+
+
+
+%\usepackage[french]{babel}
+
+\title{
+  \vspace{-3cm}
+  \includegraphics[height=2cm]{transp-or.png}
+  \hfill
+  \includegraphics[height=1.5cm]{EPFL_LOGO.png}
+  \hfill
+  \includegraphics[height=1.5cm]{ERC_EU_LOGO.png}   \\*[-0.5cm]
+  \mbox{}\hrulefill\mbox{} \\*[3cm] The title of my paper}
+\author{
+Michel Bierlaire\footnoteremember{transp-or}{\'Ecole Polytechnique
+  F\'ed\'erale de Lausanne (EPFL), School of Architecture, Civil and
+  Environmental Engineering (ENAC), Transport and Mobility Laboratory,
+  Switzerland, \{michel.bierlaire, jurarat.thiangnoi\}@epfl.ch}
+\and
+Halle Berry\footnoteremember{whitehouse}{Cats International Association, \{halle.berry@cia.gov\}}
+\and
+Jurarat Thiangnoi\footnoterecall{transp-or}
+} 
+\date{November 30, 2026}
+
+
+\begin{document}
+
+
+\begin{titlepage}
+\pagestyle{empty}
+
+\maketitle
+\vspace{2cm}
+
+%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%
+%The report number is coded as YYMMDD where YY is the year, MM the
+%month and DD the day. The number should be unique. If, by any chance,
+%two reports are produced the same, assign to one of then the number
+%corresponding to the date of the day after.
+%When a manuscript is finished, produce two versions. One with the
+%report number, and publish it as a technical report on our website,
+%one without the report number, and submit it to a journal.
+%In this case, use the template of the journal, or simply comment out the next lines.
+
+\begin{center}
+\small Report TRANSP-OR 261130 \\ Transport and Mobility Laboratory \\ School of Architecture, Civil and Environmental Engineering \\ Ecole Polytechnique F\'ed\'erale de Lausanne \\ \verb+transp-or.epfl.ch+
+\end{center}
+
+
+\end{titlepage}
+
+
+\section*{Abstract}
+
+The abstract...
+\section{Introduction}
+
+You can cite papers in a sentence, saying that
+\citeasnoun{PachSharBierGend21} have discovered something very
+important, or to cite in parentheses (e.g. \cite{MolyScarBier20}). It is
+also possible to include in the bibliography a document not cited in the
+text, although it is in general not advised to do
+so. \nocite{AbouDiabBier21}
+
+\section*{Acknowledgments}
+
+Funded by the European Union (ERC, COBRA, 101264336). Views and opinions
+expressed are however those of the author(s) only and do not necessarily
+reflect those of the European Union or the European Research Council. Neither
+the European Union nor the granting authority can be held responsible for them.
+
+\bibliographystyle{dcu}
+%%% The traanspor bibliography file can be found in the bibtex repository of the transp-or github.
+%%% https://github.com/transp-or/bibtex
+\bibliography{transpor}
+
+\end{document}
