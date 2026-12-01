@@ -41,7 +41,7 @@ Use the official EPFL logo where appropriate, following EPFL's identity guidance
 - Before a manuscript is sent to a journal, publish it on the laboratory
 webpage, and copy the PDF in the `github/COBRA/publications` public
 repository.  Make sure that the funding acknowledgement are included
-in the document.
+in the document. A template is available in `github/COBRA/publications/template`
 
 - Once a paper is accepted for publication, deposit the published version in the GitHub `github/COBRA/publications` public repository.
 
