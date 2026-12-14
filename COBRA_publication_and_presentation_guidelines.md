@@ -9,6 +9,7 @@ Use this checklist for papers, lab technical reports, slides, and other public o
 - **Call:** ERC-2025-ADG
 - **Type of action:** HORIZON-ERC
 - **ERC project / proposal number:** 101264336
+- **CORDIS project DOI:** [10.3030/101264336](https://doi.org/10.3030/101264336)
 
 Use the acronym **COBRA** and number **101264336** consistently in acknowledgements, repository records, and publication metadata.
 

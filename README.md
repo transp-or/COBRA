@@ -68,6 +68,8 @@ To cite a specific release, use its version DOI, listed on the [Zenodo record](h
 
 Funded by the European Union (ERC, COBRA, 101264336). Views and opinions expressed are however those of the author(s) only and do not necessarily reflect those of the European Union or the European Research Council. Neither the European Union nor the granting authority can be held responsible for them.
 
+Official project record: [CORDIS 101264336](https://doi.org/10.3030/101264336).
+
 <img src="https://erc.europa.eu/sites/default/files/2025-08/LOGO_ERC-FLAG_EU.png" alt="ERC and EU logo for Horizon Europe" width="220">
 
 ## Contact
