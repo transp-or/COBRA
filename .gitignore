@@ -8,3 +8,4 @@
 talks/template/template.out
 *.snm
 *.toc
+.DS_Store
