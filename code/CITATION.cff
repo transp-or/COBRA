@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use COBRA software, please cite it as below."
+type: software
+title: "COBRA: Combinatorial Optimization for Behavioral Response Analysis"
+abstract: "Research software developed in the ERC project COBRA at EPFL's Transport and Mobility Laboratory. COBRA represents travel-choice constraints directly through combinatorial optimization, removing the need for explicit enumeration of alternatives."
+authors:
+  - family-names: Bierlaire
+    given-names: Michel
+    orcid: "https://orcid.org/0000-0002-5275-7692"
+    affiliation: "École Polytechnique Fédérale de Lausanne, Transport and Mobility Laboratory"
+doi: 10.5281/zenodo.25192468
+url: "https://github.com/transp-or/COBRA"
+repository-code: "https://github.com/transp-or/COBRA"
+license: MIT
+keywords:
+  - discrete choice
+  - combinatorial optimization
+  - travel demand
+  - transport
+  - synthetic population
