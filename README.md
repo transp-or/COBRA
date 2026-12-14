@@ -31,6 +31,7 @@ This repository is the project's umbrella archive. It collects the public output
 | --- | --- |
 | `publications/` | Papers and technical reports produced by the project. `publications/template/` holds the LaTeX template for COBRA technical reports. |
 | `talks/` | Slide decks. `talks/template/` holds the Beamer template. |
+| `code/` | Research software developed in the project, released under the MIT licence. |
 | `COBRA_publication_and_presentation_guidelines.md` | The required workflow for papers, reports and slides, including the funding acknowledgement and logo rules. |
 | `.zenodo.json` | Metadata used by the Zenodo–GitHub integration. |
 

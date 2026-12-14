@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use COBRA software, please cite it as below."
-type: software
+type: generic
 title: "COBRA: Combinatorial Optimization for Behavioral Response Analysis"
 abstract: "Research software developed in the ERC project COBRA at EPFL's Transport and Mobility Laboratory. COBRA represents travel-choice constraints directly through combinatorial optimization, removing the need for explicit enumeration of alternatives."
 authors:
